@@ -1,3 +1,5 @@
+# [Home](https://github.com/BenSmithers/MultiHex/wiki) > [Core](https://github.com/BenSmithers/MultiHex/wiki/Core) > Hexmap
+
 ## Overview
 
 The Hexmap is the core class representing the map *itself*. It maintains and catalogs Hexes and Regions (soon to be more); maintaining IDs for each of these to support quick mapping between draw-space and the things contained there. 
