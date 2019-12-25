@@ -1,3 +1,5 @@
+# [Home](https://github.com/BenSmithers/MultiHex/wiki) > Core
+
 The core datatypes and functions for every hexmap.
 
 ## DataTypes
