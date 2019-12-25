@@ -6,7 +6,7 @@ The core datatypes and functions for every hexmap.
 
 Hex
 
-Hexmap
+[Hexmap](https://github.com/BenSmithers/MultiHex/wiki/Hexmap)
 
 Path
 
