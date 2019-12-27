@@ -4,13 +4,13 @@ The core datatypes and functions for every hexmap.
 
 ## DataTypes
 
-Hex
+[Hex](https://github.com/BenSmithers/MultiHex/wiki/Hex)
 
 [Hexmap](https://github.com/BenSmithers/MultiHex/wiki/Hexmap)
 
 Path
 
-Point
+[Point](https://github.com/BenSmithers/MultiHex/wiki/Point)
 
 Region
 
