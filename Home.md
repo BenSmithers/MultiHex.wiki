@@ -6,7 +6,7 @@ A good place to start are pages
 
  - [Core](https://github.com/BenSmithers/MultiHex/wiki/Core)
 
- - Map Types
+ - [Map Types](https://github.com/BenSmithers/MultiHex/wiki/Map-Types-Page)
 
  - Objects
 
