@@ -10,4 +10,4 @@ A good place to start are pages
 
  - Objects
 
- - [Tools](https://github.com/BenSmithers/MultiHex/wiki/Creating-Tools)
+ - [Tools](https://github.com/BenSmithers/MultiHex/wiki/Tools)
