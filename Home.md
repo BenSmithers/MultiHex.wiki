@@ -1,4 +1,12 @@
-Welcome to the MultiHex wiki!
+# Welcome to the MultiHex wiki!
+
+## Table of Contents 
+
+ a. [Overview](https://github.com/BenSmithers/MultiHex/wiki/Home#overview)
+
+ b. See Also
+
+## Overview
 
 It's still in its infancy and needs a lot of work. Current progress has been made towards documenting the code in the `Core` pages. Eventually there will be pages to help ease the process of contributing to the code base and creating your own map types. 
 
