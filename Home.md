@@ -1,8 +1,6 @@
 Welcome to the MultiHex wiki!
 
-This is where I'll be building the wiki. 
-
-A good place to start are pages
+It's still in its infancy and needs a lot of work. Current progress has been made towards documenting the code in the `Core` pages. Eventually there will be pages to help ease the process of contributing to the code base and creating your own map types. 
 
  - [Core](https://github.com/BenSmithers/MultiHex/wiki/Core)
 
