@@ -32,6 +32,10 @@ Constructor is called with a [HexID](https://github.com/BenSmithers/MultiHex/wik
 
  - set_color: takes an integer. Sets the region to a corresponding color from a list of color presets. 
 
+## Border Merging and Splitting
+
+This needs to be written! 
+
 ## See Also
 
  - [HexID](https://github.com/BenSmithers/MultiHex/wiki/HexIDs)
