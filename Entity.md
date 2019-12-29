@@ -1,1 +1,1 @@
-TODO
+Entity documentation will be added with the release of the Civilization editor. 
