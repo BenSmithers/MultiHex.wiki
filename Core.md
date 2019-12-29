@@ -12,7 +12,7 @@ Path
 
 [Point](https://github.com/BenSmithers/MultiHex/wiki/Point)
 
-Region
+[Region](https://github.com/BenSmithers/MultiHex/wiki/Region)
 
 ## Functions
 
