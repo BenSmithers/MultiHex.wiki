@@ -2,7 +2,7 @@
 
 ## Table of Contents 
 
- a. [Overview](https://github.com/BenSmithers/MultiHex/wiki/Home#overview)
+ a. [Overview](https://github.com/BenSmithers/MultiHex/wiki#overview)
 
  b. See Also
 
