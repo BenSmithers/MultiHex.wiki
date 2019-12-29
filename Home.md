@@ -4,11 +4,13 @@
 
  a. [Overview](https://github.com/BenSmithers/MultiHex/wiki#overview)
 
- b. See Also
+ b. [See Also](https://github.com/BenSmithers/MultiHex/wiki#see-also)
 
 ## Overview
 
 It's still in its infancy and needs a lot of work. Current progress has been made towards documenting the code in the `Core` pages. Eventually there will be pages to help ease the process of contributing to the code base and creating your own map types. 
+
+## See Also 
 
  - [Core](https://github.com/BenSmithers/MultiHex/wiki/Core)
 
