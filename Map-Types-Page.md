@@ -18,9 +18,11 @@ Regardless, the entire negative space will be reserved for hexes for the possibi
 
 * 0 - Default. Without specifying a z-value with `setZValue` method on a QScene item, it will be here. 
 
-* 2 - Entities.
+* 2-4: Paths. 
 
-* 5 - Region borders and color
+* 5-7: Entities. 
+
+* 8-9: Region borders and color
 
 * 10 - Outlines.
 
