@@ -4,7 +4,7 @@ The `Objects` script defines various classes of things to be placed _on_ the map
 
 ## Datatypes 
 
- - Entity: the template class for objects existing on a map. 
+ - [Entity](https://github.com/BenSmithers/MultiHex/wiki/Entity): the template class for objects existing on a map. 
 All points of interest on a Hexmap are either instances of, or inherit from, this class. 
 
  - Mobile: a template class for Entities which can move on a map. 
