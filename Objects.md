@@ -11,6 +11,6 @@ All points of interest on a Hexmap are either instances of, or inherit from, thi
 
  - Government: a template for those objects which have a government. 
 
- - Settlement: a generic implementation of a place where people live. Inherits from Entity and Government. 
+ - [Settlement](https://github.com/BenSmithers/MultiHex/wiki/Settlement: a generic implementation of a place where people live. Inherits from Entity and Government. 
 
  - Icons: an object maintaining several QPixIcons for use in GUIs. 
