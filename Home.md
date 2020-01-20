@@ -16,6 +16,6 @@ It's still in its infancy and needs a lot of work. Current progress has been mad
 
  - [Map Types](https://github.com/BenSmithers/MultiHex/wiki/Map-Types-Page)
 
- - Objects
+ - [Objects](https://github.com/BenSmithers/MultiHex/wiki/Objects)
 
  - [Tools](https://github.com/BenSmithers/MultiHex/wiki/Tools)
