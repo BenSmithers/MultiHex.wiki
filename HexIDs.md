@@ -9,8 +9,7 @@ The HexIDs are 64-bit unsigned integers used by a Hexmap to uniquely identify it
 HexIDs can be deconstructed to return a position on the hex grid. 
 First, consider a hexagonal tiling of 2D space where the hexes are stacked vertically. This tiling is sub-divided into two grids as shown below: the primary grid (red) and the secondary grid (blue).
 
-[ picture ]
-
+![Hexagonal lattice where vertical rows of hexagons alternate between blue and red.](https://raw.githubusercontent.com/BenSmithers/MultiHex/master/wiki_images/hexgrid.png)
 The sub-grids are essentially regular rectangular lattices; indexing them is extremely easy. We choose a Hex centered at coordinate (0,0). This hex has x and y indices of zero. 
 
 ## The Bits
