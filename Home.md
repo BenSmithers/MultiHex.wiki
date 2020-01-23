@@ -1,5 +1,7 @@
 # Welcome to the MultiHex wiki!
 
+![MultiHex logo. Mountain on hex among trees and rocks. ](https://raw.githubusercontent.com/BenSmithers/MultiHex/master/wiki_images/multihex_logo.png)
+
 ## Table of Contents 
 
  a. [Overview](https://github.com/BenSmithers/MultiHex/wiki#overview)
