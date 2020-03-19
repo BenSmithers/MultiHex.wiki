@@ -20,7 +20,7 @@ Only those attributes to be accessed by other functions are listed here. General
 
     - eid_map: A map between eIDs and HexIDs. Keys are HexIDs, the values are lists (standard Python lists) of eIDs. 
 
-- Paths: A list of Path objects. **This is subject to change. Paths will need to be generalized to support multiple types of paths**
+- path_catalog: like the region catalog. Contains dictionaries for each layer of paths (river, road) with sub-dictionaries using path IDs to reference Paths. 
 
 - Region-related. These are both like above, but with one **important** caveat. Regions are stored in layers to differentiate biomes and counties. 
 
