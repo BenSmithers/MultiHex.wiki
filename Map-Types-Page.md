@@ -2,11 +2,11 @@
 
 ## Default Map Type(s)
 
-Just overland at the moment. More on this later.
+ - [Overland](https://github.com/BenSmithers/MultiHex/wiki/Overland-Map-Type) (default)
 
 ## Creating Map Types
 
-Both the Wiki and the code need work in this regard... 
+Not really recommended at this point in time. Maybe soon though. 
 
 ## Layering 
 
