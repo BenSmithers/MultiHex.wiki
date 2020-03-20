@@ -1,6 +1,6 @@
 # [Home](https://github.com/BenSmithers/MultiHex/wiki) > Core
 
-The `core.py` script defines the fundamental datatypes and functions needed by MultiHex.
+The `core.py` script defines the fundamental datatypes and functions used by MultiHex. These tend to be generic versions; map-specific datatypes should be implemented using these as parent classes. 
 
 ## DataTypes
 
@@ -16,17 +16,17 @@ The `core.py` script defines the fundamental datatypes and functions needed by M
 
 ## Functions
 
-construct_id - 
+ - de/construct_id - these special functions are used as intermediates for identifying Hexes from positions on the map. The construct_id function takes a grid coordinate (x,y) and grid specifier (see [HexID](https://github.com/BenSmithers/MultiHex/wiki/HexIDs)), and returns a HexID. The deconstruct_id function takes a HexID and returns a tuple: grid coordinates and a grid specifier. 
 
-deconstruct_id - 
+ - load_map - de-pickles a Hexmap into a Python instance. 
 
-load_map
-
-save_map
+ - save_map - pickles a Hexmap instance to disk. 
 
 ## See also
 
- - Objects
+ - [Objects](https://github.com/BenSmithers/MultiHex/wiki/Objects)
+
+ - [Map Types](https://github.com/BenSmithers/MultiHex/wiki/Map-Types-Page)
 
 
 
