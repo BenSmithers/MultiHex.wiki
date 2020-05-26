@@ -67,16 +67,15 @@ If you want to start joining the development of MultiHex, feel free to fork the 
 If you're one of the contributors in this repository, work in a separate branch from master following the naming convention `$LastName/$Feature`. 
 Once you've implemented the feature, and your branch/fork is stable enough, make a merge request back to master. 
 
-Ultimately, I'd recommend waiting until the TerrainEditorRemix branch is merged back into master (~Mid April).
-
 Style Guide:
- - Always put as a docstring (with triple quotes) as the beginning of a class or function. 
-This docstring should explain the purpose of the function/class, the argument it or its constructor require, and any returns it has. 
-As an added bonus, it should mention when the function gets called
+ - Always put as a docstring (with triple quotes) as the beginning of classes and functions.  
+This docstring should explain the purpose of the function/class, the arguments it or its constructor require, and any returns it has. 
+As an added bonus, it should mention when the function gets called.
+ - Functions should have type-checking and raise exceptions when they encounter unexpected instances (use the `isinstance` builtin function).
+Alternatively, you can use some of the functionality implemented in PEP 3107. 
  - Generality triumphs! The idea is to be able to generalize the code to support multiple map types and tilesets. 
  - Avoid reusing code. Embrace inheritance. 
  - Since this is Python3, we use four spaces for an indent. No tab characters. 
  - Don't put profanity in committed code; it's unprofessional (this is just a good rule of thumb). 
 If you're having trouble checking, use something like [this](https://github.com/BenSmithers/Analysis/blob/master/scripts/check_profanity.sh).
- - When in doubt, follow PEP8.
 
